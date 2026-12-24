@@ -6,7 +6,7 @@
 #include <cstrike>
 #include <ripext>
 
-#define PLUGIN_VERSION "1.7.1"
+#define PLUGIN_VERSION "1.0.0"
 #define MAX_ROSTER 10
 
 ConVar g_cvApiUrl;
@@ -103,11 +103,11 @@ float g_fTeamAWinProb = 0.5;
 
 public Plugin myinfo =
 {
-    name = "FUSION Competitive Match Controller",
-    author = "FUSION Network",
-    description = "Orquestra partidas competitivas, whitelist SteamID 4 variantes, trava TR/CT, Elo e MySQL",
+    name = "Competitive Match Controller",
+    author = "Erick Deploy",
+    description = "partidas competitivas",
     version = PLUGIN_VERSION,
-    url = "https://fusioncsgoservidores.uk"
+    url = "https://github.com/Erickdeployzin/site-fusion"
 };
 
 public void OnPluginStart()
