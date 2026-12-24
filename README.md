@@ -308,22 +308,6 @@ Para publicar o site:
 10. Configure cron, filas, HTTPS, backups e monitoramento.
 11. Execute `php artisan optimize` depois de validar as configurações.
 
-Nunca disponibilize `.env`, `vendor/`, `node_modules/`, logs, dumps de banco ou arquivos privados pelo servidor web.
-
-## Segurança — leia antes de publicar
-
-Antes de enviar o projeto ao GitHub:
-
-- Confirme que `.env` está ignorado pelo Git e não está versionado.
-- Revise `.env.example`: ele deve conter somente valores vazios ou exemplos fictícios. Remova chaves, tokens, senhas, APP_KEY e segredos que tenham sido usados de verdade.
-- Revise `config/database.php` e todos os arquivos de configuração/código. Credenciais não devem existir como valores padrão no código.
-- Se alguma credencial real já foi incluída em um commit, apenas apagar o arquivo no commit seguinte não resolve: revogue/rotacione a credencial e avalie limpar o histórico Git.
-- Não envie dumps de bancos, arquivos `.sql`, dados de usuários, logs, demos privadas ou arquivos de produção.
-- Use contas de banco com privilégios mínimos.
-- Mantenha `APP_DEBUG=false` em produção.
-
-**Atenção:** o pacote fornecido para análise contém um `.env` e o `.env.example` possui valores que precisam ser revisados. Também foram encontrados valores de senha padrão diretamente em `config/database.php`. Não publique o repositório antes de remover esses valores do código e rotacionar qualquer credencial que seja real. O `.gitignore` já lista `.env` e `vendor/`, mas isso não protege arquivos que já tenham sido adicionados ao histórico do Git.
-
 ## Estrutura do projeto
 
 ```text
@@ -345,16 +329,6 @@ routes/
 storage/              # Logs, cache e arquivos gerados
 tests/                # Testes automatizados
 ```
-
-## Contribuição
-
-Contribuições podem ser feitas por meio de Fork e Pull Request. Antes de enviar alterações:
-
-1. Crie uma branch para sua alteração.
-2. Descreva o problema ou funcionalidade implementada.
-3. Teste o fluxo afetado.
-4. Não inclua credenciais, dados privados ou arquivos gerados.
-
 ## Licença e uso
 
 Consulte o arquivo `LICENSE` deste repositório. Se não houver um arquivo de licença, o código não deve ser presumido como livre para redistribuição, modificação ou uso comercial. Defina e publique uma licença antes de anunciar permissões de reutilização.
