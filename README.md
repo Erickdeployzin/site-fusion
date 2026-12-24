@@ -329,12 +329,6 @@ routes/
 storage/              # Logs, cache e arquivos gerados
 tests/                # Testes automatizados
 ```
-## Licença e uso
-
-Consulte o arquivo `LICENSE` deste repositório. Se não houver um arquivo de licença, o código não deve ser presumido como livre para redistribuição, modificação ou uso comercial. Defina e publique uma licença antes de anunciar permissões de reutilização.
-
----
-
 **Fusion — Source Code**
 
-Projeto disponibilizado para fins de estudo, desenvolvimento e colaboração, respeitando as dependências, credenciais e licenças de terceiros.
+Projeto disponibilizado para usar como quiser.
