@@ -53,7 +53,7 @@ Para utilizar somente a estrutura básica, configure primeiro o banco principal.
 ### 1. Clonar o repositório
 
 ```bash
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
+git clone https://github.com/Erickdeployzin/site-fusion.git
 cd SEU-REPOSITORIO
 ```
 
